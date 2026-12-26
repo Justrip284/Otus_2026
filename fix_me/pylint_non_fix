@@ -1,0 +1,13 @@
+************* Module fix_me
+fix_me\fix_me.py:8:0: C0304: Final newline missing (missing-final-newline)
+fix_me\fix_me.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+fix_me\fix_me.py:1:0: C0116: Missing function or method docstring (missing-function-docstring)
+fix_me\fix_me.py:1:22: W0621: Redefining name 'nums' from outer scope (line 6) (redefined-outer-name)
+fix_me\fix_me.py:3:16: E0602: Undefined variable 'numbers' (undefined-variable)
+fix_me\fix_me.py:4:4: W0612: Unused variable 'average' (unused-variable)
+fix_me\fix_me.py:7:9: E0602: Undefined variable 'calculat_average' (undefined-variable)
+fix_me\fix_me.py:8:0: E0602: Undefined variable 'Print' (undefined-variable)
+
+-----------------------------------------------------------------------------------------------------
+Your code has been rated at 0.00/10 (previous run: 0.00/10, +0.00) -- below fail-under threshold (10)
+
