@@ -1,0 +1,6 @@
+[1mfix_me/fix_me.py[m[36m:[m3[36m:[m17[36m:[m [1m[31mF821[m undefined name 'numbers'
+[1mfix_me/fix_me.py[m[36m:[m4[36m:[m5[36m:[m [1m[31mF841[m local variable 'average' is assigned to but never used
+[1mfix_me/fix_me.py[m[36m:[m6[36m:[m1[36m:[m [1m[31mE305[m expected 2 blank lines after class or function definition, found 1
+[1mfix_me/fix_me.py[m[36m:[m7[36m:[m10[36m:[m [1m[31mF821[m undefined name 'calculat_average'
+[1mfix_me/fix_me.py[m[36m:[m8[36m:[m1[36m:[m [1m[31mF821[m undefined name 'Print'
+[1mfix_me/fix_me.py[m[36m:[m8[36m:[m33[36m:[m [1m[31mW292[m no newline at end of file
